@@ -1,0 +1,20 @@
+[project]
+name = "video-to-ascii"
+version = "0.1.0"
+description = "Convert videos into ASCII-rendered videos"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24.0",
+  "opencv-python>=4.8.0",
+  "Pillow>=10.0.0",
+  "tqdm>=4.66.0",
+]
+
+[project.scripts]
+video2ascii = "ascii_video.cli:main"
+video2ascii-play = "ascii_video.terminal_player:main"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
